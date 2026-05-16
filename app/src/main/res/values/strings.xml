@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Grama-Suvidha</string>
+    <string name="welcome_name">Welcome, Your Name</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="project_details_title">Project Details</string>
+    <string name="status_all">All</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_delayed">Delayed</string>
+
+    <string name="update_progress">Update Progress</string>
+    <string name="report_issue">Report Issue</string>
+    <string name="before">Before</string>
+    <string name="after">After</string>
+
+    <string name="report_an_issue_title">Report an Issue</string>
+    <string name="submit_button">Submit</string>
+    <string name="issue_reported_success">Issue Reported Successfully</string>
+
+    <string name="empty_list_message">No ongoing works available at the moment.</string>
+    <string name="budget_label">Budget: ₹%1$s</string>
+    <string name="ends_label">Ends: %1$s</string>
+    <string name="progress_complete">%1$d%% Complete</string>
+
+
+    <!-- Profile Strings -->
+    <string name="profile_name_placeholder">Ashish Jain</string>
+    <string name="profile_email_placeholder">admin@gramasuvidha.com</string>
+    <string name="label_total">Total</string>
+    <string name="label_done">Done</string>
+    <string name="label_pending">Pending</string>
+    <string name="label_role">Role: %1$s</string>
+    <string name="label_location">Location: %1$s</string>
+    <string name="default_role">Project Supervisor</string>
+    <string name="default_location">Karnataka, India</string>
+    <string name="btn_logout">LOGOUT</string>
+    <string name="profile_image_content_description">Profile Image</string>
+    <string name="label_profile">Profile</string>
+</resources>

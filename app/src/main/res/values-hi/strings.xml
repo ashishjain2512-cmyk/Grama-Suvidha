@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_name">स्वागत है, Your Name</string>
+
+    <string name="app_name">ग्राम-सुविधा</string>
+
+    <string name="project_details_title">परियोजना का विवरण</string>
+    <string name="status_all">सभी</string>
+    <string name="status_completed">पूर्ण</string>
+    <string name="status_in_progress">प्रगति पर</string>
+    <string name="status_delayed">विलंबित</string>
+
+    <string name="update_progress">प्रगति अपडेट करें</string>
+    <string name="report_issue">समस्या दर्ज करें</string>
+    <string name="before">पहले</string>
+    <string name="after">बाद में</string>
+
+    <string name="report_an_issue_title">समस्या दर्ज करें</string>
+    <string name="submit_button">जमा करें</string>
+    <string name="issue_reported_success">समस्या सफलतापूर्वक दर्ज की गई!</string>
+
+    <string name="empty_list_message">कोई परियोजना नहीं मिली।</string>
+    <string name="budget_label">बजट: ₹%1$s</string>
+    <string name="ends_label">समाप्ति: %1$s</string>
+    <string name="progress_complete">%1$d%% पूर्ण</string>
+
+    <!-- Profile Strings -->
+    <string name="profile_name_placeholder">आशीष जैन</string>
+    <string name="profile_email_placeholder">admin@gramasuvidha.com</string>
+    <string name="label_total">कुल</string>
+    <string name="label_done">पूरा हुआ</string>
+    <string name="label_pending">लंभित</string>
+    <string name="label_role">भूमिका: %1$s</string>
+    <string name="label_location">स्थान: %1$s</string>
+    <string name="default_role">परियोजना पर्यवेक्षक</string>
+    <string name="default_location">कर्नाटक, भारत</string>
+    <string name="btn_logout">लॉग आउट</string>
+    <string name="profile_image_content_description">प्रोफ़ाइल छवि</string>
+    <string name="label_profile">प्रोफ़ाइल</string>
+</resources>

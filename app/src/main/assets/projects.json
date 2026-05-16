@@ -1,0 +1,122 @@
+[
+  {
+    "id": "P001",
+    "name": "Main Road Repair",
+    "budget": "2,50,000",
+    "status": "In Progress",
+    "completion_percent": 55,
+    "start_date": "2025-01-10",
+    "expected_end": "2025-06-30",
+    "description": "Repair of 1.2 km stretch near the market.",
+    "before_image": "road_before",
+    "after_image": "road_after"
+  },
+  {
+    "id": "P002",
+    "name": "Community Hall Construction",
+    "budget": "15,00,000",
+    "status": "In Progress",
+    "completion_percent": 30,
+    "start_date": "2024-11-01",
+    "expected_end": "2025-08-15",
+    "description": "Building a new multi-purpose hall for village events.",
+    "before_image": "hall_before",
+    "after_image": "hall_after"
+  },
+  {
+    "id": "P003",
+    "name": "Pond Rejuvenation",
+    "budget": "4,00,000",
+    "status": "Completed",
+    "completion_percent": 100,
+    "start_date": "2024-05-10",
+    "expected_end": "2024-12-20",
+    "description": "Desilting and cleaning of the central village pond.",
+    "before_image": "pond_before",
+    "after_image": "pond_after"
+  },
+  {
+    "id": "P004",
+    "name": "Borewell Installation",
+    "budget": "1,20,000",
+    "status": "Completed",
+    "completion_percent": 100,
+    "start_date": "2025-02-01",
+    "expected_end": "2025-02-28",
+    "description": "New drinking water borewell in the north ward.",
+    "before_image": "borewell_before",
+    "after_image": "borewell_after"
+  },
+  {
+    "id": "P005",
+    "name": "Primary School Renovation",
+    "budget": "8,50,000",
+    "status": "Delayed",
+    "completion_percent": 40,
+    "start_date": "2024-09-15",
+    "expected_end": "2025-03-30",
+    "description": "Repairing the roof and painting the local government school.",
+    "before_image": "school_before",
+    "after_image": "school_after"
+  },
+  {
+    "id": "P006",
+    "name": "Solar Street Lights",
+    "budget": "5,00,000",
+    "status": "In Progress",
+    "completion_percent": 80,
+    "start_date": "2025-01-20",
+    "expected_end": "2025-04-10",
+    "description": "Installing 50 solar street lights across the main pathways.",
+    "before_image": "lights_before",
+    "after_image": "lights_after"
+  },
+  {
+    "id": "P007",
+    "name": "Drainage System Upgrade",
+    "budget": "6,75,000",
+    "status": "Delayed",
+    "completion_percent": 25,
+    "start_date": "2024-12-01",
+    "expected_end": "2025-05-30",
+    "description": "Laying underground drainage pipes in the south ward.",
+    "before_image": "drain_before",
+    "after_image": "drain_after"
+  },
+  {
+    "id": "P008",
+    "name": "Public Library Setup",
+    "budget": "3,00,000",
+    "status": "Completed",
+    "completion_percent": 100,
+    "start_date": "2024-08-01",
+    "expected_end": "2024-11-30",
+    "description": "Converting an old building into a public reading room.",
+    "before_image": "library_before",
+    "after_image": "library_after"
+  },
+  {
+    "id": "P009",
+    "name": "Panchayat Office Extension",
+    "budget": "9,00,000",
+    "status": "In Progress",
+    "completion_percent": 15,
+    "start_date": "2025-03-01",
+    "expected_end": "2025-10-31",
+    "description": "Adding two new administrative rooms to the Gram Panchayat office.",
+    "before_image": "office_before",
+    "after_image": "office_after"
+  },
+  {
+    "id": "P010",
+    "name": "Waste Management Plant",
+    "budget": "12,00,000",
+    "status": "In Progress",
+    "completion_percent": 5,
+    "start_date": "2025-04-05",
+    "expected_end": "2026-02-28",
+    "description": "Setting up a solid waste segregation and composting unit.",
+    "before_image": "waste_before",
+    "after_image": "waste_after"
+  }
+]
